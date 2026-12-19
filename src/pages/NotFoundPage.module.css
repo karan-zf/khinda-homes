@@ -1,0 +1,29 @@
+.page {
+  min-height: 76svh;
+  display: flex;
+  align-items: center;
+  padding: calc(var(--header-h) + 4rem) 0 5rem;
+  background-color: var(--surface-paper);
+}
+
+.inner {
+  max-width: 720px;
+}
+
+.title {
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  margin-top: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.desc {
+  font-size: 1.02rem;
+  color: var(--ink-soft);
+  margin-bottom: 2.2rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}

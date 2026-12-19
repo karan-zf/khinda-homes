@@ -1,145 +1,45 @@
 # Khinda Limited Website
 
-A modern, responsive website for Khinda Limited - a licensed family-owned residential renovation and finishing company serving Alberta.
+Multi-page architectural website for **Khinda Limited** — a licensed, insured, and WCB-covered family-owned company specializing in **Precision Millwork**, **Professional Painting**, and **Quality Flooring**, with supporting renovations, basement development, and exterior finishing across **Alberta and British Columbia**.
 
-## 🚀 Features
+## Tech Stack
+- **React 18** + **TypeScript** + **Vite 5**
+- **React Router DOM v7** (client-side multi-page routing)
+- **CSS Modules** with honed limestone, ink, and brushed-gold design tokens
+- **Google Fonts:** `Plus Jakarta Sans`, `Playfair Display`, `Inter`
 
-- **Modern React Stack**: Built with React 18, TypeScript, and Vite
-- **Responsive Design**: Fully responsive layout optimized for mobile, tablet, and desktop
-- **Smooth Animations**: Fade-in/out transitions for image galleries and testimonials
-- **Dynamic Image Gallery**: Auto-rotating showcase of 29 renovation projects
-- **Mobile Navigation**: Hamburger menu for seamless mobile browsing
-- **Performance Optimized**: Fast loading times with lazy loading and optimized assets
-- **SEO Ready**: Proper meta tags and semantic HTML structure
+## Pages & Routes
+| Route | Description |
+| --- | --- |
+| `/` | Editorial landing experience with auto-crossfading hero, Three Worlds showcases, Selected Work preview, on-site crew showcase & testimonials |
+| `/services` | All 6 capabilities in alternating chapters with category-specific auto-slideshows & 4-step process band |
+| `/services/:slug` | Dedicated detail pages (`millwork`, `painting`, `flooring`, `planning`, `renovations`, `exteriors`) |
+| `/products` | Material & finish spreads covering woodwork, coatings, flooring/tile/epoxy, and exterior systems |
+| `/portfolio` | 82-photo curated archive with URL-synced category filters (`?category=`), **Gallery / Index** dual-view toggle, spotlight slideshow & synchronized lightbox |
+| `/about` | Company story, profile ledger, hands-on crew slideshow, Alberta & British Columbia service areas & client feedback |
+| `/contact` | Fort McMurray office details, drafting-grid Location Card (`Load Map` / Apple Maps link), and validated inquiry form (`?service=` pre-fill) |
 
-## 📁 Project Structure
-
-```
-kh/
-├── public/
-│   └── assets/
-│       ├── logo/
-│       │   └── kh-logo.jpeg
-│       └── works/
-│           └── work-01.jpeg to work-29.jpeg
-├── src/
-│   ├── components/
-│   │   ├── Header.tsx
-│   │   ├── Hero.tsx
-│   │   ├── About.tsx
-│   │   ├── Services.tsx
-│   │   ├── Gallery.tsx
-│   │   ├── WorksShowcase.tsx
-│   │   ├── Testimonials.tsx
-│   │   ├── Contact.tsx
-│   │   └── Footer.tsx
-│   ├── data/
-│   │   ├── testimonials.ts
-│   │   ├── services.ts
-│   │   └── contact.ts
-│   ├── hooks/
-│   │   └── useFadeAnimation.ts
-│   ├── App.tsx
-│   ├── main.tsx
-│   └── index.css
-├── package.json
-├── vite.config.ts
-└── tsconfig.json
-```
-
-## 🛠️ Installation
-
-1. Install dependencies:
+## Scripts
 ```bash
 npm install
+npm run dev       # Start local dev server
+npm run build     # Type-check and build production dist/
+npm run preview   # Serve production dist/ locally
 ```
 
-## 🚀 Development
+## Optional Environment Variables
+Copy `.env.example` to `.env` if needed:
+- `VITE_FORM_ENDPOINT` — Optional JSON `POST` endpoint (e.g., Formspree or custom API) for server-side enquiry submission. When unset, the Contact form validates inputs and prepares a formatted `mailto:info@khindaltd.com` draft with one-click copy support.
+- `VITE_SITE_URL` — Production origin for canonical & `og:url` metadata (defaults to `https://khindaltd.com`).
 
-Start the development server:
-```bash
-npm run dev
-```
+## Hosting & SPA Fallback Configs Included
+- **Netlify / Cloudflare Pages:** `public/_redirects`
+- **Vercel:** `vercel.json`
+- **Apache / cPanel:** `public/.htaccess`
 
-The site will be available at `http://localhost:5173/`
-
-## 🏗️ Build
-
-Build for production:
-```bash
-npm run build
-```
-
-The production files will be in the `dist/` directory.
-
-## 👀 Preview Production Build
-
-Preview the production build locally:
-```bash
-npm run preview
-```
-
-## 🎨 Design Features
-
-### Color Palette
-- **Navy Blue** (#1a2b48): Primary text and headings
-- **Gold** (#d4a574): Accent color for highlights and CTAs
-- **Cream** (#faf8f5): Light background sections
-- **White** (#ffffff): Clean sections
-- **Black** (#000000): Footer and dark sections
-
-### Typography
-- **Headings**: Playfair Display (serif) - Elegant and professional
-- **Body Text**: Inter (sans-serif) - Clean and readable
-
-## 📱 Sections
-
-1. **Hero**: Eye-catching introduction with company tagline
-2. **About**: Company description with image grid
-3. **Services**: Three main service categories
-4. **Gallery**: Project gallery with hover effects
-5. **Works Showcase**: Auto-rotating gallery of 29 renovation projects
-6. **Testimonials**: Client reviews with carousel navigation
-7. **Contact**: Office information, hours, and contact details
-8. **Footer**: Legal links and copyright
-
-## ✨ Key Features
-
-### Animated Works Gallery
-- Displays 9 random images at a time
-- Auto-rotates every 5 seconds
-- Smooth fade-in/out transitions
-- Showcases all 29 renovation projects
-
-### Mobile-First Design
-- Hamburger menu for mobile navigation
-- Responsive grid layouts
-- Touch-friendly interactions
-- Optimized images for mobile
-
-### Performance
-- Lazy loading for images
-- Optimized bundle size
-- Fast initial load time
-- Smooth animations using CSS transitions
-
-## 📞 Contact Information
-
-**Office**: 303-116 Loutit Road, Fort McMurray, Alberta, Canada T9K 0K5  
-**Phone**: 780-803-3245  
-**Email**: info@khindaltd.com  
-**Social**: @khindahomes  
-
-**Office Hours**: Monday to Friday 9:00 am to 6:00 pm, Weekends by appointment
-
-## 🔧 Technologies Used
-
-- React 18
-- TypeScript
-- Vite
-- CSS Modules
-- Google Fonts (Playfair Display, Inter)
-
-## 📝 License
-
-© 2026 Khinda Limited. All rights reserved.
+## Verified Contact Information
+- **Office:** 107-242C Powder Dr, Fort McMurray AB T9K 0B6, Canada
+- **Phone:** +1 (780) 804-3245
+- **Email:** info@khindaltd.com
+- **Social:** [@khinda_ltd](https://www.instagram.com/khinda_ltd/)
+- **Hours:** Monday to Friday 9:00 am to 6:00 pm; Weekends by appointment

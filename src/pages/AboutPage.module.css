@@ -1,0 +1,302 @@
+.page {
+  background-color: var(--surface-paper);
+  padding-top: var(--header-h);
+}
+
+.intro {
+  padding: clamp(4rem, 7vw, 6.25rem) 0 var(--space-y);
+  border-bottom: 1px solid var(--line);
+}
+
+.introGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+  align-items: start;
+}
+
+.title {
+  font-size: clamp(2.5rem, 5vw, 4.4rem);
+  margin-top: 1rem;
+  margin-bottom: 1.6rem;
+}
+
+.title .serif-gold {
+  display: block;
+}
+
+.lead {
+  font-size: clamp(1.06rem, 1.4vw, 1.2rem);
+  color: var(--ink);
+  line-height: 1.68;
+  margin-bottom: 1.25rem;
+}
+
+.body {
+  font-size: 0.98rem;
+  color: var(--ink-soft);
+  line-height: 1.78;
+  margin-bottom: 1.1rem;
+}
+
+.body strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.introActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 2rem;
+}
+
+.specColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.specCard {
+  background-color: var(--surface-linen);
+  border: 1px solid var(--line-strong);
+  padding: 1.5rem 1.75rem;
+}
+
+.specHeader {
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 0.25rem;
+}
+
+.specRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.72rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.specRow:last-child {
+  border-bottom: none;
+  padding-bottom: 0.1rem;
+}
+
+.specRow dt {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.specRow dd {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink);
+  text-align: right;
+}
+
+.introPlate img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* Crew Band */
+.crewBand {
+  padding: var(--space-y) 0;
+  background-color: var(--surface-ink);
+  color: var(--ink-light);
+}
+
+.crewGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.crewTitle {
+  font-size: clamp(1.9rem, 3.4vw, 2.95rem);
+  margin-top: 0.9rem;
+  margin-bottom: 1.25rem;
+}
+
+.crewCopy p {
+  font-size: 0.98rem;
+  color: var(--ink-light-soft);
+  margin-bottom: 1.85rem;
+}
+
+/* Areas We Serve */
+.areasSection {
+  padding: var(--space-y) 0;
+  background-color: var(--surface-linen);
+  border-bottom: 1px solid var(--line);
+}
+
+.areasHeader {
+  max-width: 660px;
+  margin-bottom: 2.75rem;
+}
+
+.areasTitle {
+  font-size: clamp(1.9rem, 3.5vw, 3rem);
+  margin-top: 0.8rem;
+  margin-bottom: 0.9rem;
+}
+
+.areasSub {
+  font-size: 0.98rem;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+
+.provincesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2rem, 5vw, 4.5rem);
+  border-top: 1px solid var(--line-strong);
+  padding-top: 2.25rem;
+}
+
+.provinceColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.provinceHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 2px solid var(--gold);
+}
+
+.provinceHeading {
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.provinceCode {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--gold-deep);
+}
+
+.cityList {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem 2rem;
+}
+
+.cityList li {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--ink);
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--line);
+}
+
+/* Testimonials */
+.testimonials {
+  padding: var(--space-y) 0;
+  background-color: var(--surface-paper);
+}
+
+.voicesHeader {
+  margin-bottom: 2.5rem;
+}
+
+.voicesTitle {
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  margin-top: 0.8rem;
+}
+
+.voicesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.voiceCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.75rem;
+  padding: 2rem;
+  background-color: var(--surface-linen);
+  border: 1px solid var(--line-strong);
+}
+
+.voiceCard blockquote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.06rem;
+  line-height: 1.72;
+  color: var(--ink);
+}
+
+.voiceCard figcaption {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.rule {
+  width: 24px;
+  height: 1.5px;
+  background-color: var(--gold);
+}
+
+@media (max-width: 1024px) {
+  .introGrid,
+  .crewGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .voicesGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 780px) {
+  .provincesGrid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .cityList {
+    grid-template-columns: 1fr;
+  }
+
+  .specRow {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .specRow dd {
+    text-align: left;
+  }
+}

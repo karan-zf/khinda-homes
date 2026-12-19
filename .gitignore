@@ -45,3 +45,6 @@ build
 
 # Vercel
 .vercel
+
+# Local raw asset backups (not needed for build/deploy)
+source-assets/
